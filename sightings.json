@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-27T04:44:03.138076+00:00",
-  "count": 348,
+  "last_updated": "2026-12-27T12:47:26.643050+00:00",
+  "count": 349,
   "live_count": 65,
-  "baseline_count": 283,
+  "baseline_count": 284,
   "position_updates": {
     "gbr_vanguard": [
       {
@@ -11596,6 +11596,16 @@
         "source_url": "https://www.hisutton.com/Timeline-2022-Ukraine-Invasion-At-Sea.html",
         "published": "2026-12-20T01:00:00+00:00",
         "recorded_at": "2026-12-27T04:44:03.138055+00:00"
+      },
+      {
+        "lat": 35.896,
+        "lon": 17.915,
+        "location": "Mediterranean Sea",
+        "source": "HI Sutton",
+        "title": "Timeline of Ukraine Invasion: War In The Black Sea",
+        "source_url": "https://www.hisutton.com/Timeline-2022-Ukraine-Invasion-At-Sea.html",
+        "published": "2026-12-20T01:00:00+00:00",
+        "recorded_at": "2026-12-27T12:47:26.643038+00:00"
       }
     ],
     "uss_seawolf": [
@@ -21700,6 +21710,16 @@
         "source_url": "https://news.usni.org/2026/08/10/usni-news-fleet-and-marine-tracker-aug-10-2026",
         "published": "Mon, 10 Aug 2026 17:28:48 +0000",
         "recorded_at": "2026-12-27T04:44:03.138043+00:00"
+      },
+      {
+        "lat": 35.787,
+        "lon": 17.927,
+        "location": "Mediterranean Sea",
+        "source": "USNI Fleet",
+        "title": "USNI News Fleet and Marine Tracker: Aug. 10, 2026",
+        "source_url": "https://news.usni.org/2026/08/10/usni-news-fleet-and-marine-tracker-aug-10-2026",
+        "published": "Mon, 10 Aug 2026 17:28:48 +0000",
+        "recorded_at": "2026-12-27T12:47:26.643028+00:00"
       }
     ],
     "rus_krasno": [
@@ -29106,6 +29126,16 @@
         "source_url": "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
         "published": "Fri, 18 Dec 2026 13:59:12 -0500",
         "recorded_at": "2026-12-27T04:44:03.138070+00:00"
+      },
+      {
+        "lat": 80.096,
+        "lon": 14.841,
+        "location": "Arctic",
+        "source": "The War Zone",
+        "title": "German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan",
+        "source_url": "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
+        "published": "Fri, 18 Dec 2026 13:59:12 -0500",
+        "recorded_at": "2026-12-27T12:47:26.643045+00:00"
       }
     ],
     "aus_collins": [
@@ -33914,6 +33944,16 @@
         "source_url": "https://news.usni.org/2026/12/25/usni-news-2026-dateline-tracker",
         "published": "Fri, 25 Dec 2026 14:54:28 +0000",
         "recorded_at": "2026-12-27T04:44:03.138010+00:00"
+      },
+      {
+        "lat": 26.402,
+        "lon": 56.304,
+        "location": "Strait Of Hormuz",
+        "source": "USNI News",
+        "title": "USNI News 2026 Dateline Tracker",
+        "source_url": "https://news.usni.org/2026/12/25/usni-news-2026-dateline-tracker",
+        "published": "Fri, 25 Dec 2026 14:54:28 +0000",
+        "recorded_at": "2026-12-27T12:47:26.643000+00:00"
       }
     ],
     "aus_farncomb": [
@@ -44516,6 +44556,16 @@
         "source_url": "https://news.usni.org/2026/10/26/usni-news-fleet-and-marine-tracker-oct-26-2026",
         "published": "Mon, 26 Oct 2026 17:13:04 +0000",
         "recorded_at": "2026-12-27T04:44:03.138032+00:00"
+      },
+      {
+        "lat": 35.908,
+        "lon": 17.846,
+        "location": "Mediterranean Sea",
+        "source": "USNI Fleet",
+        "title": "USNI News Fleet and Marine Tracker: Oct. 26, 2026",
+        "source_url": "https://news.usni.org/2026/10/26/usni-news-fleet-and-marine-tracker-oct-26-2026",
+        "published": "Mon, 26 Oct 2026 17:13:04 +0000",
+        "recorded_at": "2026-12-27T12:47:26.643020+00:00"
       }
     ],
     "sgp_stalwart": [
@@ -55606,6 +55656,16 @@
         "source_url": "https://news.usni.org/2026/07/03/usni-news-western-pacific-pulse-july-3-2026",
         "published": "Fri, 03 Jul 2026 12:08:23 +0000",
         "recorded_at": "2026-12-27T04:44:03.138047+00:00"
+      },
+      {
+        "lat": 19.828,
+        "lon": 140.077,
+        "location": "Western Pacific",
+        "source": "USNI Fleet",
+        "title": "USNI News Western Pacific Pulse: July 3 2026",
+        "source_url": "https://news.usni.org/2026/07/03/usni-news-western-pacific-pulse-july-3-2026",
+        "published": "Fri, 03 Jul 2026 12:08:23 +0000",
+        "recorded_at": "2026-12-27T12:47:26.643031+00:00"
       }
     ],
     "irn_ghadir1": [
@@ -60252,6 +60312,16 @@
         "source_url": "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
         "published": "Fri, 18 Dec 2026 12:29:09 -0500",
         "recorded_at": "2026-12-27T04:44:03.138073+00:00"
+      },
+      {
+        "lat": 42.812,
+        "lon": 34.29,
+        "location": "Black Sea",
+        "source": "The War Zone",
+        "title": "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
+        "source_url": "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
+        "published": "Fri, 18 Dec 2026 12:29:09 -0500",
+        "recorded_at": "2026-12-27T12:47:26.643048+00:00"
       }
     ],
     "chn_shang": [
@@ -75052,6 +75122,16 @@
         "source_url": "https://news.usni.org/2026/06/22/usni-news-fleet-and-marine-tracker-june-22-2026",
         "published": "Mon, 22 Jun 2026 18:46:33 +0000",
         "recorded_at": "2026-12-27T04:44:03.138049+00:00"
+      },
+      {
+        "lat": 36.027,
+        "lon": 18.249,
+        "location": "Mediterranean Sea",
+        "source": "USNI Fleet",
+        "title": "USNI News Fleet and Marine Tracker: June 22, 2026",
+        "source_url": "https://news.usni.org/2026/06/22/usni-news-fleet-and-marine-tracker-june-22-2026",
+        "published": "Mon, 22 Jun 2026 18:46:33 +0000",
+        "recorded_at": "2026-12-27T12:47:26.643035+00:00"
       }
     ],
     "uss_newjersey": [
@@ -82102,6 +82182,16 @@
         "source_url": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
         "published": "Tue, 22 Dec 2026 13:21:37 -0500",
         "recorded_at": "2026-12-27T04:44:03.138067+00:00"
+      },
+      {
+        "lat": 43.296,
+        "lon": 34.179,
+        "location": "Black Sea",
+        "source": "The War Zone",
+        "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
+        "source_url": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+        "published": "Tue, 22 Dec 2026 13:21:37 -0500",
+        "recorded_at": "2026-12-27T12:47:26.643042+00:00"
       }
     ],
     "deu_u35": [
@@ -98380,6 +98470,16 @@
         "source_url": "https://news.usni.org/2026/09/08/usni-news-fleet-and-marine-tracker-sept-8-2026",
         "published": "Tue, 08 Sep 2026 18:16:40 +0000",
         "recorded_at": "2026-12-27T04:44:03.138040+00:00"
+      },
+      {
+        "lat": 36.135,
+        "lon": 18.199,
+        "location": "Mediterranean Sea",
+        "source": "USNI Fleet",
+        "title": "USNI News Fleet and Marine Tracker: Sept. 8, 2026",
+        "source_url": "https://news.usni.org/2026/09/08/usni-news-fleet-and-marine-tracker-sept-8-2026",
+        "published": "Tue, 08 Sep 2026 18:16:40 +0000",
+        "recorded_at": "2026-12-27T12:47:26.643024+00:00"
       }
     ],
     "chn_yuan2": [
@@ -104801,10 +104901,10 @@
       "source": "USNI News",
       "source_url": "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
       "location": "Western Pacific",
-      "lat": 19.917,
-      "lon": 139.725,
+      "lat": 20.016,
+      "lon": 140.04,
       "published": "Wed, 23 Dec 2026 17:36:02 +0000",
-      "scraped_at": "2026-12-27T04:43:42.795194+00:00",
+      "scraped_at": "2026-12-27T12:46:59.919827+00:00",
       "priority": 3
     },
     {
@@ -104816,10 +104916,10 @@
       "source": "Naval News",
       "source_url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
       "location": "Rota",
-      "lat": 36.394,
-      "lon": -6.004,
+      "lat": 36.386,
+      "lon": -6.284,
       "published": "Wed, 23 Dec 2026 14:59:56 +0000",
-      "scraped_at": "2026-12-27T04:43:47.296621+00:00",
+      "scraped_at": "2026-12-27T12:47:06.168620+00:00",
       "priority": 3
     },
     {
@@ -104834,7 +104934,7 @@
       "lat": null,
       "lon": null,
       "published": "Wed, 23 Dec 2026 08:50:06 +0000",
-      "scraped_at": "2026-12-27T04:43:48.011738+00:00",
+      "scraped_at": "2026-12-27T12:47:06.442990+00:00",
       "priority": 3
     },
     {
@@ -104846,10 +104946,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/05/26/usni-news-fleet-and-marine-tracker-may-26-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.767,
-      "lon": 18.077,
+      "lat": 35.861,
+      "lon": 18.246,
       "published": "Tue, 26 May 2026 17:21:50 +0000",
-      "scraped_at": "2026-12-27T04:43:44.694627+00:00",
+      "scraped_at": "2026-12-27T12:47:01.720559+00:00",
       "priority": 3
     },
     {
@@ -104864,7 +104964,7 @@
       "lat": null,
       "lon": null,
       "published": "Tue, 22 Dec 2026 18:08:36 +0000",
-      "scraped_at": "2026-12-27T04:43:42.832526+00:00",
+      "scraped_at": "2026-12-27T12:46:59.962701+00:00",
       "priority": 3
     },
     {
@@ -104879,7 +104979,7 @@
       "lat": null,
       "lon": null,
       "published": "Tue, 22 Dec 2026 16:36:16 +0000",
-      "scraped_at": "2026-12-27T04:43:48.416585+00:00",
+      "scraped_at": "2026-12-27T12:47:06.717434+00:00",
       "priority": 3
     },
     {
@@ -104894,22 +104994,7 @@
       "lat": null,
       "lon": null,
       "published": "Tue, 22 Dec 2026 14:31:24 +0000",
-      "scraped_at": "2026-12-27T04:43:42.879396+00:00",
-      "priority": 3
-    },
-    {
-      "id": "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026/",
-      "sub_id": "rus_gepard",
-      "sub_name": "gepard",
-      "title": "Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026",
-      "summary": "At VIDEX 2026 in Hanoi, Vietnam displayed a 104.8 m ASW corvette, the PT-176 naval gun, the 240 km VSM-02 missile, and its revived BPS-500 class. \n The post  Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026  appeared first on  Naval News .",
-      "source": "Naval News",
-      "source_url": "https://www.navalnews.com/naval-news/2026/12/vietnam-asw-corvette-naval-weapons-videx-2026/",
-      "location": "Rota",
-      "lat": 36.576,
-      "lon": -6.217,
-      "published": "Tue, 22 Dec 2026 09:22:39 +0000",
-      "scraped_at": "2026-12-27T04:43:48.424361+00:00",
+      "scraped_at": "2026-12-27T12:46:59.998593+00:00",
       "priority": 3
     },
     {
@@ -104921,10 +105006,10 @@
       "source": "USNI News",
       "source_url": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
       "location": "South China Sea",
-      "lat": 13.829,
-      "lon": 114.252,
+      "lat": 13.745,
+      "lon": 113.729,
       "published": "Tue, 15 Dec 2026 21:25:36 +0000",
-      "scraped_at": "2026-12-27T04:43:43.091832+00:00",
+      "scraped_at": "2026-12-27T12:47:00.175263+00:00",
       "priority": 3
     },
     {
@@ -104936,10 +105021,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/10/13/usni-news-fleet-and-marine-tracker-oct-13-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.223,
-      "lon": 18.27,
+      "lat": 35.822,
+      "lon": 17.782,
       "published": "Tue, 13 Oct 2026 19:11:00 +0000",
-      "scraped_at": "2026-12-27T04:43:43.834192+00:00",
+      "scraped_at": "2026-12-27T12:47:00.902426+00:00",
       "priority": 3
     },
     {
@@ -104951,10 +105036,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/09/08/usni-news-fleet-and-marine-tracker-sept-8-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.94,
-      "lon": 18.195,
+      "lat": 36.135,
+      "lon": 18.199,
       "published": "Tue, 08 Sep 2026 18:16:40 +0000",
-      "scraped_at": "2026-12-27T04:43:44.053536+00:00",
+      "scraped_at": "2026-12-27T12:47:01.109202+00:00",
       "priority": 3
     },
     {
@@ -104966,10 +105051,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/07/07/usni-news-fleet-and-marine-tracker-july-7-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.141,
-      "lon": 17.877,
+      "lat": 36.088,
+      "lon": 17.902,
       "published": "Tue, 07 Jul 2026 19:10:30 +0000",
-      "scraped_at": "2026-12-27T04:43:44.411776+00:00",
+      "scraped_at": "2026-12-27T12:47:01.455419+00:00",
       "priority": 3
     },
     {
@@ -104981,10 +105066,10 @@
       "source": "USNI News",
       "source_url": "https://news.usni.org/2026/12/24/eu-funds-continental-development-for-corvettes-unmanned-surface-vessels",
       "location": "North Atlantic",
-      "lat": 54.89,
-      "lon": -29.802,
+      "lat": 54.817,
+      "lon": -29.717,
       "published": "Thu, 24 Dec 2026 15:02:41 +0000",
-      "scraped_at": "2026-12-27T04:43:42.708075+00:00",
+      "scraped_at": "2026-12-27T12:46:59.840543+00:00",
       "priority": 3
     },
     {
@@ -104999,7 +105084,7 @@
       "lat": null,
       "lon": null,
       "published": "Thu, 24 Dec 2026 13:25:07 +0000",
-      "scraped_at": "2026-12-27T04:43:42.753971+00:00",
+      "scraped_at": "2026-12-27T12:46:59.883444+00:00",
       "priority": 3
     },
     {
@@ -105011,10 +105096,25 @@
       "source": "USNI News",
       "source_url": "https://news.usni.org/2026/12/17/amphib-uss-arlington-in-hii-newport-news-dry-dock-for-unplanned-repair",
       "location": "Norfolk",
-      "lat": 36.833,
-      "lon": -76.416,
+      "lat": 37.138,
+      "lon": -76.203,
       "published": "Thu, 17 Dec 2026 22:13:39 +0000",
-      "scraped_at": "2026-12-27T04:43:43.035944+00:00",
+      "scraped_at": "2026-12-27T12:47:00.124560+00:00",
+      "priority": 3
+    },
+    {
+      "id": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
+      "sub_id": null,
+      "sub_name": null,
+      "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
+      "summary": "Taiwan’s Hai Kun submarine (SS-711) conducted its first deep-submergence trial on December 24, 2026, after completing shallow-water tests, CSBC says. \n The post  Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial  appeared first on  Naval News .",
+      "source": "Naval News",
+      "source_url": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
+      "location": "Position Non Confirmée",
+      "lat": null,
+      "lon": null,
+      "published": "Sun, 27 Dec 2026 09:29:28 +0000",
+      "scraped_at": "2026-12-27T12:47:05.177206+00:00",
       "priority": 3
     },
     {
@@ -105026,10 +105126,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/08/31/usni-news-fleet-and-marine-tracker-aug-31-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.781,
-      "lon": 18.018,
+      "lat": 35.759,
+      "lon": 18.3,
       "published": "Mon, 31 Aug 2026 17:57:58 +0000",
-      "scraped_at": "2026-12-27T04:43:44.096354+00:00",
+      "scraped_at": "2026-12-27T12:47:01.146219+00:00",
       "priority": 3
     },
     {
@@ -105041,10 +105141,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.11,
-      "lon": 17.755,
+      "lat": 36.23,
+      "lon": 18.041,
       "published": "Mon, 30 Nov 2026 17:22:45 +0000",
-      "scraped_at": "2026-12-27T04:43:43.530034+00:00",
+      "scraped_at": "2026-12-27T12:47:00.628993+00:00",
       "priority": 3
     },
     {
@@ -105056,10 +105156,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/06/29/usni-news-fleet-and-marine-tracker-june-29-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.825,
-      "lon": 18.074,
+      "lat": 35.914,
+      "lon": 18.064,
       "published": "Mon, 29 Jun 2026 17:00:52 +0000",
-      "scraped_at": "2026-12-27T04:43:44.459180+00:00",
+      "scraped_at": "2026-12-27T12:47:01.499751+00:00",
       "priority": 3
     },
     {
@@ -105071,10 +105171,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/09/28/usni-news-fleet-and-marine-tracker-sept-28-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.029,
-      "lon": 17.998,
+      "lat": 35.78,
+      "lon": 17.724,
       "published": "Mon, 28 Sep 2026 18:01:35 +0000",
-      "scraped_at": "2026-12-27T04:43:43.945172+00:00",
+      "scraped_at": "2026-12-27T12:47:01.003410+00:00",
       "priority": 3
     },
     {
@@ -105086,10 +105186,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/07/27/usni-news-fleet-and-marine-tracker-july-27-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.148,
-      "lon": 17.869,
+      "lat": 35.75,
+      "lon": 17.783,
       "published": "Mon, 27 Jul 2026 17:16:06 +0000",
-      "scraped_at": "2026-12-27T04:43:44.255017+00:00",
+      "scraped_at": "2026-12-27T12:47:01.309892+00:00",
       "priority": 3
     },
     {
@@ -105101,10 +105201,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/10/26/usni-news-fleet-and-marine-tracker-oct-26-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.763,
-      "lon": 17.872,
+      "lat": 35.908,
+      "lon": 17.846,
       "published": "Mon, 26 Oct 2026 17:13:04 +0000",
-      "scraped_at": "2026-12-27T04:43:43.736310+00:00",
+      "scraped_at": "2026-12-27T12:47:00.800239+00:00",
       "priority": 3
     },
     {
@@ -105116,10 +105216,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/08/24/usni-news-fleet-and-marine-tracker-aug-24-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.835,
-      "lon": 17.991,
+      "lat": 35.934,
+      "lon": 18.287,
       "published": "Mon, 24 Aug 2026 15:20:52 +0000",
-      "scraped_at": "2026-12-27T04:43:44.150648+00:00",
+      "scraped_at": "2026-12-27T12:47:01.192806+00:00",
       "priority": 3
     },
     {
@@ -105131,10 +105231,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/11/23/usni-news-fleet-and-marine-tracker-nov-23-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.008,
-      "lon": 18.077,
+      "lat": 36.1,
+      "lon": 17.966,
       "published": "Mon, 23 Nov 2026 19:39:32 +0000",
-      "scraped_at": "2026-12-27T04:43:43.583498+00:00",
+      "scraped_at": "2026-12-27T12:47:00.668559+00:00",
       "priority": 3
     },
     {
@@ -105146,10 +105246,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/06/22/usni-news-fleet-and-marine-tracker-june-22-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.136,
-      "lon": 18.267,
+      "lat": 36.027,
+      "lon": 18.249,
       "published": "Mon, 22 Jun 2026 18:46:33 +0000",
-      "scraped_at": "2026-12-27T04:43:44.465107+00:00",
+      "scraped_at": "2026-12-27T12:47:01.504851+00:00",
       "priority": 3
     },
     {
@@ -105161,10 +105261,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/09/21/usni-news-fleet-and-marine-tracker-sept-21-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.086,
-      "lon": 18.217,
+      "lat": 36.108,
+      "lon": 17.957,
       "published": "Mon, 21 Sep 2026 16:50:43 +0000",
-      "scraped_at": "2026-12-27T04:43:43.999353+00:00",
+      "scraped_at": "2026-12-27T12:47:01.054409+00:00",
       "priority": 3
     },
     {
@@ -105176,10 +105276,10 @@
       "source": "USNI News",
       "source_url": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.708,
-      "lon": 17.71,
+      "lat": 36.161,
+      "lon": 18.115,
       "published": "Mon, 21 Dec 2026 18:00:43 +0000",
-      "scraped_at": "2026-12-27T04:43:42.933111+00:00",
+      "scraped_at": "2026-12-27T12:47:00.038310+00:00",
       "priority": 3
     },
     {
@@ -105191,10 +105291,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/07/20/usni-news-fleet-and-marine-tracker-july-20-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.245,
-      "lon": 18.132,
+      "lat": 35.713,
+      "lon": 18.144,
       "published": "Mon, 20 Jul 2026 19:35:42 +0000",
-      "scraped_at": "2026-12-27T04:43:44.303386+00:00",
+      "scraped_at": "2026-12-27T12:47:01.362187+00:00",
       "priority": 3
     },
     {
@@ -105206,10 +105306,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/10/19/usni-news-fleet-and-marine-tracker-oct-19-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.088,
-      "lon": 18.059,
+      "lat": 36.289,
+      "lon": 17.8,
       "published": "Mon, 19 Oct 2026 16:18:29 +0000",
-      "scraped_at": "2026-12-27T04:43:43.778718+00:00",
+      "scraped_at": "2026-12-27T12:47:00.840514+00:00",
       "priority": 3
     },
     {
@@ -105221,10 +105321,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/08/17/usni-news-fleet-and-marine-tracker-aug-17-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.1,
-      "lon": 17.874,
+      "lat": 35.845,
+      "lon": 17.923,
       "published": "Mon, 17 Aug 2026 16:44:25 +0000",
-      "scraped_at": "2026-12-27T04:43:44.193377+00:00",
+      "scraped_at": "2026-12-27T12:47:01.256566+00:00",
       "priority": 3
     },
     {
@@ -105236,10 +105336,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/11/16/usni-news-fleet-and-marine-tracker-nov-16-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.3,
-      "lon": 18.064,
+      "lat": 36.13,
+      "lon": 18.02,
       "published": "Mon, 16 Nov 2026 19:55:16 +0000",
-      "scraped_at": "2026-12-27T04:43:43.628494+00:00",
+      "scraped_at": "2026-12-27T12:47:00.708720+00:00",
       "priority": 3
     },
     {
@@ -105251,10 +105351,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/06/15/usni-news-fleet-and-marine-tracker-june-15-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.986,
-      "lon": 17.848,
+      "lat": 35.907,
+      "lon": 18.27,
       "published": "Mon, 15 Jun 2026 17:03:39 +0000",
-      "scraped_at": "2026-12-27T04:43:44.507775+00:00",
+      "scraped_at": "2026-12-27T12:47:01.556890+00:00",
       "priority": 3
     },
     {
@@ -105266,10 +105366,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/09/14/usni-news-fleet-and-marine-tracker-sept-14-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.173,
-      "lon": 17.907,
+      "lat": 35.995,
+      "lon": 18.058,
       "published": "Mon, 14 Sep 2026 19:26:11 +0000",
-      "scraped_at": "2026-12-27T04:43:44.048468+00:00",
+      "scraped_at": "2026-12-27T12:47:01.104798+00:00",
       "priority": 3
     },
     {
@@ -105281,10 +105381,10 @@
       "source": "USNI News",
       "source_url": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.861,
-      "lon": 18.019,
+      "lat": 35.917,
+      "lon": 18.139,
       "published": "Mon, 14 Dec 2026 19:00:33 +0000",
-      "scraped_at": "2026-12-27T04:43:43.142596+00:00",
+      "scraped_at": "2026-12-27T12:47:00.231975+00:00",
       "priority": 3
     },
     {
@@ -105296,10 +105396,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/07/13/usni-news-fleet-and-marine-tracker-july-13-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.284,
-      "lon": 17.786,
+      "lat": 36.137,
+      "lon": 17.858,
       "published": "Mon, 13 Jul 2026 17:51:07 +0000",
-      "scraped_at": "2026-12-27T04:43:44.359051+00:00",
+      "scraped_at": "2026-12-27T12:47:01.414631+00:00",
       "priority": 3
     },
     {
@@ -105311,10 +105411,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/08/10/usni-news-fleet-and-marine-tracker-aug-10-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.114,
-      "lon": 18.26,
+      "lat": 35.787,
+      "lon": 17.927,
       "published": "Mon, 10 Aug 2026 17:28:48 +0000",
-      "scraped_at": "2026-12-27T04:43:44.199870+00:00",
+      "scraped_at": "2026-12-27T12:47:01.262262+00:00",
       "priority": 3
     },
     {
@@ -105326,10 +105426,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/11/09/usni-news-fleet-and-marine-tracker-nov-9-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.907,
-      "lon": 17.889,
+      "lat": 36.238,
+      "lon": 18.017,
       "published": "Mon, 09 Nov 2026 19:18:38 +0000",
-      "scraped_at": "2026-12-27T04:43:43.678614+00:00",
+      "scraped_at": "2026-12-27T12:47:00.748165+00:00",
       "priority": 3
     },
     {
@@ -105341,10 +105441,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/06/08/usni-news-fleet-and-marine-tracker-june-8-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.734,
-      "lon": 18.232,
+      "lat": 36.007,
+      "lon": 17.862,
       "published": "Mon, 08 Jun 2026 17:48:30 +0000",
-      "scraped_at": "2026-12-27T04:43:44.556019+00:00",
+      "scraped_at": "2026-12-27T12:47:01.625375+00:00",
       "priority": 3
     },
     {
@@ -105356,10 +105456,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/10/05/usni-news-fleet-and-marine-tracker-oct-5-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.057,
-      "lon": 17.739,
+      "lat": 35.708,
+      "lon": 17.831,
       "published": "Mon, 05 Oct 2026 18:13:05 +0000",
-      "scraped_at": "2026-12-27T04:43:43.895004+00:00",
+      "scraped_at": "2026-12-27T12:47:00.944366+00:00",
       "priority": 3
     },
     {
@@ -105371,10 +105471,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/08/03/usni-news-fleet-and-marine-tracker-aug-3-2026",
       "location": "Mediterranean Sea",
-      "lat": 35.723,
-      "lon": 18.139,
+      "lat": 36.097,
+      "lon": 17.706,
       "published": "Mon, 03 Aug 2026 15:36:38 +0000",
-      "scraped_at": "2026-12-27T04:43:44.207539+00:00",
+      "scraped_at": "2026-12-27T12:47:01.269289+00:00",
       "priority": 3
     },
     {
@@ -105386,10 +105486,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/11/02/usni-news-fleet-and-marine-tracker-nov-2-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.019,
-      "lon": 17.881,
+      "lat": 36.071,
+      "lon": 17.732,
       "published": "Mon, 02 Nov 2026 21:46:18 +0000",
-      "scraped_at": "2026-12-27T04:43:43.730345+00:00",
+      "scraped_at": "2026-12-27T12:47:00.794429+00:00",
       "priority": 3
     },
     {
@@ -105401,10 +105501,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/06/01/usni-news-fleet-and-marine-tracker-june-1-2026",
       "location": "Mediterranean Sea",
-      "lat": 36.158,
-      "lon": 17.917,
+      "lat": 36.133,
+      "lon": 17.94,
       "published": "Mon, 01 Jun 2026 17:16:11 +0000",
-      "scraped_at": "2026-12-27T04:43:44.641515+00:00",
+      "scraped_at": "2026-12-27T12:47:01.682535+00:00",
       "priority": 3
     },
     {
@@ -105416,10 +105516,10 @@
       "source": "USNI News",
       "source_url": "https://news.usni.org/2026/12/25/usni-news-2026-dateline-tracker",
       "location": "Strait Of Hormuz",
-      "lat": 26.668,
-      "lon": 56.217,
+      "lat": 26.402,
+      "lon": 56.304,
       "published": "Fri, 25 Dec 2026 14:54:28 +0000",
-      "scraped_at": "2026-12-27T04:43:42.584762+00:00",
+      "scraped_at": "2026-12-27T12:46:59.752100+00:00",
       "priority": 3
     },
     {
@@ -105431,10 +105531,10 @@
       "source": "USNI News",
       "source_url": "https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026",
       "location": "Western Pacific",
-      "lat": 20.083,
-      "lon": 140.233,
+      "lat": 19.918,
+      "lon": 140.256,
       "published": "Fri, 25 Dec 2026 14:44:39 +0000",
-      "scraped_at": "2026-12-27T04:43:42.659773+00:00",
+      "scraped_at": "2026-12-27T12:46:59.799946+00:00",
       "priority": 3
     },
     {
@@ -105446,10 +105546,10 @@
       "source": "Naval News",
       "source_url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
       "location": "Yokosuka",
-      "lat": 35.088,
-      "lon": 139.404,
+      "lat": 35.248,
+      "lon": 139.631,
       "published": "Fri, 25 Dec 2026 10:36:14 +0000",
-      "scraped_at": "2026-12-27T04:43:46.547534+00:00",
+      "scraped_at": "2026-12-27T12:47:05.879571+00:00",
       "priority": 3
     },
     {
@@ -105461,10 +105561,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/05/22/usni-news-western-pacific-pulse-may-22-2026",
       "location": "Western Pacific",
-      "lat": 20.035,
-      "lon": 140.034,
+      "lat": 20.001,
+      "lon": 140.017,
       "published": "Fri, 22 May 2026 19:14:51 +0000",
-      "scraped_at": "2026-12-27T04:43:44.743131+00:00",
+      "scraped_at": "2026-12-27T12:47:01.781369+00:00",
       "priority": 3
     },
     {
@@ -105479,7 +105579,7 @@
       "lat": null,
       "lon": null,
       "published": "Fri, 18 Dec 2026 18:46:45 +0000",
-      "scraped_at": "2026-12-27T04:43:42.986392+00:00",
+      "scraped_at": "2026-12-27T12:47:00.081954+00:00",
       "priority": 3
     },
     {
@@ -105491,10 +105591,10 @@
       "source": "USNI Fleet",
       "source_url": "https://news.usni.org/2026/07/03/usni-news-western-pacific-pulse-july-3-2026",
       "location": "Western Pacific",
-      "lat": 20.146,
-      "lon": 140.14,
+      "lat": 19.828,
+      "lon": 140.077,
       "published": "Fri, 03 Jul 2026 12:08:23 +0000",
-      "scraped_at": "2026-12-27T04:43:44.415930+00:00",
+      "scraped_at": "2026-12-27T12:47:01.458954+00:00",
       "priority": 3
     },
     {
@@ -105506,10 +105606,10 @@
       "source": "HI Sutton",
       "source_url": "https://www.hisutton.com/Timeline-2022-Ukraine-Invasion-At-Sea.html",
       "location": "Mediterranean Sea",
-      "lat": 35.78,
-      "lon": 17.991,
+      "lat": 35.896,
+      "lon": 17.915,
       "published": "2026-12-20T01:00:00+00:00",
-      "scraped_at": "2026-12-27T04:43:48.821786+00:00",
+      "scraped_at": "2026-12-27T12:47:07.480060+00:00",
       "priority": 3
     },
     {
@@ -105524,7 +105624,7 @@
       "lat": null,
       "lon": null,
       "published": "2026-12-19T00:00:00+00:00",
-      "scraped_at": "2026-12-27T04:43:48.879249+00:00",
+      "scraped_at": "2026-12-27T12:47:07.575929+00:00",
       "priority": 3
     },
     {
@@ -105539,7 +105639,7 @@
       "lat": null,
       "lon": null,
       "published": "2026-12-18T00:00:00+00:00",
-      "scraped_at": "2026-12-27T04:43:48.953225+00:00",
+      "scraped_at": "2026-12-27T12:47:07.694272+00:00",
       "priority": 3
     },
     {
@@ -105554,7 +105654,7 @@
       "lat": null,
       "lon": null,
       "published": "2026-12-07T00:00:00+00:00",
-      "scraped_at": "2026-12-27T04:43:49.013124+00:00",
+      "scraped_at": "2026-12-27T12:47:07.796024+00:00",
       "priority": 3
     },
     {
@@ -105569,7 +105669,7 @@
       "lat": null,
       "lon": null,
       "published": "2026-11-22T14:00:00+00:00",
-      "scraped_at": "2026-12-27T04:43:49.086599+00:00",
+      "scraped_at": "2026-12-27T12:47:07.897445+00:00",
       "priority": 3
     },
     {
@@ -105584,7 +105684,7 @@
       "lat": null,
       "lon": null,
       "published": "2026-11-14T03:01:00+00:00",
-      "scraped_at": "2026-12-27T04:43:49.147646+00:00",
+      "scraped_at": "2026-12-27T12:47:07.977976+00:00",
       "priority": 3
     },
     {
@@ -105599,7 +105699,7 @@
       "lat": null,
       "lon": null,
       "published": "2026-10-26T00:01:00+00:00",
-      "scraped_at": "2026-12-27T04:43:49.224028+00:00",
+      "scraped_at": "2026-12-27T12:47:08.104450+00:00",
       "priority": 3
     },
     {
@@ -105614,7 +105714,7 @@
       "lat": null,
       "lon": null,
       "published": "2026-10-16T00:01:00+00:00",
-      "scraped_at": "2026-12-27T04:43:49.280762+00:00",
+      "scraped_at": "2026-12-27T12:47:08.225411+00:00",
       "priority": 3
     },
     {
@@ -105626,10 +105726,10 @@
       "source": "The War Zone",
       "source_url": "https://www.twz.com/sea/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons",
       "location": "Pacific Ocean",
-      "lat": 9.93,
-      "lon": -150.261,
+      "lat": 9.808,
+      "lon": -149.856,
       "published": "Wed, 23 Dec 2026 14:41:01 -0500",
-      "scraped_at": "2026-12-27T04:43:49.723540+00:00",
+      "scraped_at": "2026-12-27T12:47:08.929509+00:00",
       "priority": 2
     },
     {
@@ -105641,10 +105741,10 @@
       "source": "The War Zone",
       "source_url": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
       "location": "Black Sea",
-      "lat": 42.791,
-      "lon": 33.735,
+      "lat": 43.296,
+      "lon": 34.179,
       "published": "Tue, 22 Dec 2026 13:21:37 -0500",
-      "scraped_at": "2026-12-27T04:43:49.733798+00:00",
+      "scraped_at": "2026-12-27T12:47:08.939514+00:00",
       "priority": 2
     },
     {
@@ -105656,10 +105756,10 @@
       "source": "Bellingcat",
       "source_url": "https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran/",
       "location": "Faslane",
-      "lat": 55.963,
-      "lon": -4.808,
+      "lat": 55.914,
+      "lon": -4.53,
       "published": "Thu, 05 Nov 2026 09:46:18 +0000",
-      "scraped_at": "2026-12-27T04:43:50.582362+00:00",
+      "scraped_at": "2026-12-27T12:47:10.367709+00:00",
       "priority": 2
     },
     {
@@ -105674,7 +105774,7 @@
       "lat": null,
       "lon": null,
       "published": "Sat, 19 Dec 2026 13:04:16 -0500",
-      "scraped_at": "2026-12-27T04:43:49.812329+00:00",
+      "scraped_at": "2026-12-27T12:47:09.050463+00:00",
       "priority": 2
     },
     {
@@ -105686,10 +105786,10 @@
       "source": "The War Zone",
       "source_url": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
       "location": "Kitsap",
-      "lat": 47.801,
-      "lon": -122.366,
+      "lat": 47.687,
+      "lon": -122.333,
       "published": "Fri, 18 Dec 2026 16:39:15 -0500",
-      "scraped_at": "2026-12-27T04:43:49.892599+00:00",
+      "scraped_at": "2026-12-27T12:47:09.139075+00:00",
       "priority": 2
     },
     {
@@ -105701,10 +105801,10 @@
       "source": "The War Zone",
       "source_url": "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
       "location": "Arctic",
-      "lat": 80.237,
-      "lon": 14.823,
+      "lat": 80.096,
+      "lon": 14.841,
       "published": "Fri, 18 Dec 2026 13:59:12 -0500",
-      "scraped_at": "2026-12-27T04:43:49.898229+00:00",
+      "scraped_at": "2026-12-27T12:47:09.144210+00:00",
       "priority": 2
     },
     {
@@ -105716,10 +105816,10 @@
       "source": "The War Zone",
       "source_url": "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
       "location": "Black Sea",
-      "lat": 42.969,
-      "lon": 34.205,
+      "lat": 42.812,
+      "lon": 34.29,
       "published": "Fri, 18 Dec 2026 12:29:09 -0500",
-      "scraped_at": "2026-12-27T04:43:49.967483+00:00",
+      "scraped_at": "2026-12-27T12:47:09.213353+00:00",
       "priority": 2
     },
     {
@@ -105734,7 +105834,7 @@
       "lat": null,
       "lon": null,
       "published": "Wed, 16 Dec 2026 09:00:06 +0000",
-      "scraped_at": "2026-12-27T04:43:50.861235+00:00",
+      "scraped_at": "2026-12-27T12:47:10.803681+00:00",
       "priority": 1
     },
     {
@@ -105746,10 +105846,10 @@
       "source": "War on the Rocks",
       "source_url": "https://warontherocks.com/who-repairs-the-internet-in-wartime/",
       "location": "Arctic",
-      "lat": 79.761,
-      "lon": 14.959,
+      "lat": 80.103,
+      "lon": 14.903,
       "published": "Thu, 05 Nov 2026 08:30:04 +0000",
-      "scraped_at": "2026-12-27T04:43:51.077877+00:00",
+      "scraped_at": "2026-12-27T12:47:11.108096+00:00",
       "priority": 1
     },
     {
@@ -105764,7 +105864,7 @@
       "lat": null,
       "lon": null,
       "published": "Mon, 07 Dec 2026 09:00:30 +0000",
-      "scraped_at": "2026-12-27T04:43:50.966503+00:00",
+      "scraped_at": "2026-12-27T12:47:10.943836+00:00",
       "priority": 1
     },
     {
@@ -105780,10 +105880,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap-Bangor, Washington",
       "location_en": "NSWC Kitsap-Bangor, Washington",
-      "lat": 47.772,
-      "lon": -122.682,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.778,
+      "lon": -122.64,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -105799,10 +105899,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Busan, South Korea",
       "location_en": "Busan, South Korea",
-      "lat": 35.17,
-      "lon": 128.973,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.151,
+      "lon": 129.103,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -105818,10 +105918,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.854,
-      "lon": -76.244,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.898,
+      "lon": -76.291,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -105837,10 +105937,10 @@
       "source_url": "https://www.iiss.org",
       "location": "GIUK Gap, North Atlantic",
       "location_en": "GIUK Gap, North Atlantic",
-      "lat": 62.741,
-      "lon": -21.554,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 62.886,
+      "lon": -21.517,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -105856,10 +105956,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap, Washington",
       "location_en": "NSWC Kitsap, Washington",
-      "lat": 47.771,
-      "lon": -122.412,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.685,
+      "lon": -122.354,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -105875,10 +105975,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap, Washington",
       "location_en": "NSWC Kitsap, Washington",
-      "lat": 47.473,
-      "lon": -122.71,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.557,
+      "lon": -122.58,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -105894,10 +105994,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Gadzhievo",
       "location_en": "Barents Sea, Gadzhievo",
-      "lat": 72.507,
-      "lon": 28.001,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 72.442,
+      "lon": 28.026,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -105913,10 +106013,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Severomorsk",
       "location_en": "Barents Sea, Severomorsk",
-      "lat": 70.404,
-      "lon": 35.989,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 70.569,
+      "lon": 36.001,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -105932,10 +106032,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Norwegian Sea",
       "location_en": "Norwegian Sea",
-      "lat": 69.055,
-      "lon": 16.012,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 69.087,
+      "lon": 15.935,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -105951,10 +106051,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Black Sea",
       "location_en": "Black Sea",
-      "lat": 44.555,
-      "lon": 33.57,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 44.681,
+      "lon": 33.507,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -105970,10 +106070,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Yulin Base, Hainan",
       "location_en": "Yulin Base, Hainan",
-      "lat": 18.212,
-      "lon": 109.573,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.181,
+      "lon": 109.486,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -105989,10 +106089,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South China Sea",
       "location_en": "South China Sea",
-      "lat": 16.091,
-      "lon": 114.496,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 16.096,
+      "lon": 114.507,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106008,10 +106108,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMNB Clyde, Faslane",
       "location_en": "HMNB Clyde, Faslane",
-      "lat": 55.854,
-      "lon": -4.767,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 55.935,
+      "lon": -4.788,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106027,10 +106127,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Gulf of Oman",
       "location_en": "Gulf of Oman",
-      "lat": 24.434,
-      "lon": 57.528,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 24.505,
+      "lon": 57.472,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106046,10 +106146,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Île Longue, Brest",
       "location_en": "Île Longue, Brest",
-      "lat": 48.386,
-      "lon": -4.506,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 48.284,
+      "lon": -4.394,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106065,10 +106165,10 @@
       "source_url": "https://www.iiss.org",
       "location": "North Atlantic (ZOSTRAN)",
       "location_en": "North Atlantic (ZOSTRAN)",
-      "lat": 48.574,
-      "lon": -18.088,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 48.438,
+      "lon": -17.934,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106084,10 +106184,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Baltic Sea, Kiel",
       "location_en": "Baltic Sea, Kiel",
-      "lat": 55.554,
-      "lon": 12.518,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 55.575,
+      "lon": 12.41,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106103,10 +106203,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Tsushima Strait",
       "location_en": "Tsushima Strait",
-      "lat": 34.941,
-      "lon": 129.943,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.041,
+      "lon": 129.949,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106122,10 +106222,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Yellow Sea",
       "location_en": "Yellow Sea",
-      "lat": 36.054,
-      "lon": 124.015,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.978,
+      "lon": 123.923,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106141,10 +106241,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sinpo, DPRK",
       "location_en": "Sinpo, DPRK",
-      "lat": 40.102,
-      "lon": 128.192,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 39.939,
+      "lon": 128.125,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106160,10 +106260,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Strait of Hormuz",
       "location_en": "Strait of Hormuz",
-      "lat": 26.533,
-      "lon": 56.286,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 26.543,
+      "lon": 56.217,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106179,10 +106279,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Aegean Sea",
       "location_en": "Aegean Sea",
-      "lat": 38.422,
-      "lon": 26.09,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 38.405,
+      "lon": 25.903,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106198,10 +106298,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMAS Stirling, Perth",
       "location_en": "HMAS Stirling, Perth",
-      "lat": -32.225,
-      "lon": 115.639,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -32.181,
+      "lon": 115.773,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106217,10 +106317,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Victoria, Canada",
       "location_en": "Victoria, Canada",
-      "lat": 48.419,
-      "lon": -123.414,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 48.342,
+      "lon": -123.311,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106236,10 +106336,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Den Helder, Netherlands",
       "location_en": "Den Helder, Netherlands",
-      "lat": 52.941,
-      "lon": 4.844,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 52.902,
+      "lon": 4.795,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106255,10 +106355,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Augusta, Sicily",
       "location_en": "Augusta, Sicily",
-      "lat": 37.053,
-      "lon": 15.477,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.043,
+      "lon": 15.526,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106274,10 +106374,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Cartagena, Spain",
       "location_en": "Cartagena, Spain",
-      "lat": 37.537,
-      "lon": -0.999,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.621,
+      "lon": -1.044,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106293,10 +106393,10 @@
       "source_url": "https://www.iiss.org",
       "location": "North Sea",
       "location_en": "North Sea",
-      "lat": 60.992,
-      "lon": 2.955,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 61.014,
+      "lon": 3.096,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106312,10 +106412,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Baltic Sea, Karlskrona",
       "location_en": "Baltic Sea, Karlskrona",
-      "lat": 56.241,
-      "lon": 15.557,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 56.185,
+      "lon": 15.492,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106331,10 +106431,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Aegean Sea, Salamis",
       "location_en": "Aegean Sea, Salamis",
-      "lat": 37.898,
-      "lon": 23.559,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.933,
+      "lon": 23.6,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106350,10 +106450,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Itaguaí, Rio de Janeiro",
       "location_en": "Itaguaí, Rio de Janeiro",
-      "lat": -22.801,
-      "lon": -43.783,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -22.912,
+      "lon": -43.832,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106369,10 +106469,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Karachi",
       "location_en": "Arabian Sea, Karachi",
-      "lat": 23.982,
-      "lon": 63.032,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 24.057,
+      "lon": 62.927,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106388,10 +106488,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Cam Ranh Bay, Vietnam",
       "location_en": "Cam Ranh Bay, Vietnam",
-      "lat": 11.958,
-      "lon": 109.264,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 11.95,
+      "lon": 109.239,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106407,10 +106507,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Western Mediterranean",
       "location_en": "Western Mediterranean",
-      "lat": 37.211,
-      "lon": 2.426,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.275,
+      "lon": 2.482,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106426,10 +106526,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Kings Bay, Georgia",
       "location_en": "Kings Bay, Georgia",
-      "lat": 30.555,
-      "lon": -80.769,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 30.583,
+      "lon": -80.778,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106445,10 +106545,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap-Bangor, Washington",
       "location_en": "NSWC Kitsap-Bangor, Washington",
-      "lat": 47.81,
-      "lon": -122.744,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.739,
+      "lon": -122.808,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106464,10 +106564,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap, Bremerton",
       "location_en": "NSWC Kitsap, Bremerton",
-      "lat": 47.503,
-      "lon": -122.666,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.512,
+      "lon": -122.727,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106483,10 +106583,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.337,
-      "lon": -157.949,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.38,
+      "lon": -157.926,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106502,10 +106602,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.412,
-      "lon": -158.043,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.357,
+      "lon": -157.992,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106521,10 +106621,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Gadzhievo",
       "location_en": "Barents Sea, Gadzhievo",
-      "lat": 69.546,
-      "lon": 32.914,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 69.476,
+      "lon": 32.951,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106540,10 +106640,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Gadzhievo",
       "location_en": "Barents Sea, Gadzhievo",
-      "lat": 69.435,
-      "lon": 32.961,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 69.534,
+      "lon": 33.009,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106559,10 +106659,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Vilyuchinsk, Pacific",
       "location_en": "Vilyuchinsk, Pacific",
-      "lat": 52.901,
-      "lon": 158.751,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 52.979,
+      "lon": 158.774,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106578,10 +106678,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Gadzhievo",
       "location_en": "Barents Sea, Gadzhievo",
-      "lat": 69.046,
-      "lon": 33.176,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 69.074,
+      "lon": 33.193,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106597,10 +106697,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Vladivostok, Pacific Fleet",
       "location_en": "Vladivostok, Pacific Fleet",
-      "lat": 53.026,
-      "lon": 158.698,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 52.974,
+      "lon": 158.579,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106616,10 +106716,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Severomorsk",
       "location_en": "Barents Sea, Severomorsk",
-      "lat": 69.035,
-      "lon": 33.557,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 69.075,
+      "lon": 33.407,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106635,10 +106735,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Rybachiy, Pacific Fleet",
       "location_en": "Rybachiy, Pacific Fleet",
-      "lat": 52.978,
-      "lon": 158.686,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 52.987,
+      "lon": 158.594,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106654,10 +106754,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Yulin Base, Hainan",
       "location_en": "Yulin Base, Hainan",
-      "lat": 18.224,
-      "lon": 109.566,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.212,
+      "lon": 109.553,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106673,10 +106773,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South China Sea",
       "location_en": "South China Sea",
-      "lat": 20.036,
-      "lon": 110.292,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 20.109,
+      "lon": 110.287,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106692,10 +106792,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Yulin Base, Hainan",
       "location_en": "Yulin Base, Hainan",
-      "lat": 18.192,
-      "lon": 109.481,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.268,
+      "lon": 109.47,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106711,10 +106811,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South China Sea",
       "location_en": "South China Sea",
-      "lat": 22.349,
-      "lon": 114.141,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 22.26,
+      "lon": 114.26,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106730,10 +106830,10 @@
       "source_url": "https://www.iiss.org",
       "location": "East China Sea",
       "location_en": "East China Sea",
-      "lat": 25.009,
-      "lon": 121.628,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 25.001,
+      "lon": 121.718,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106749,10 +106849,10 @@
       "source_url": "https://www.iiss.org",
       "location": "North Atlantic, CASD Patrol",
       "location_en": "North Atlantic, CASD Patrol",
-      "lat": 52.061,
-      "lon": -19.974,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 52.089,
+      "lon": -20.068,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106768,10 +106868,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMNB Clyde, Faslane",
       "location_en": "HMNB Clyde, Faslane",
-      "lat": 56.062,
-      "lon": -4.948,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 56.061,
+      "lon": -4.942,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106787,10 +106887,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Mediterranean Sea",
       "location_en": "Mediterranean Sea",
-      "lat": 37.935,
-      "lon": 8.043,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.986,
+      "lon": 8.03,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106806,10 +106906,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMNB Clyde, Faslane",
       "location_en": "HMNB Clyde, Faslane",
-      "lat": 56.149,
-      "lon": -4.834,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 56.086,
+      "lon": -4.776,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106825,10 +106925,10 @@
       "source_url": "https://www.iiss.org",
       "location": "North Atlantic (FOST patrol)",
       "location_en": "North Atlantic (FOST patrol)",
-      "lat": 46.464,
-      "lon": -14.82,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 46.467,
+      "lon": -14.776,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106844,10 +106944,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Île Longue, Brest",
       "location_en": "Île Longue, Brest",
-      "lat": 48.385,
-      "lon": -4.553,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 48.317,
+      "lon": -4.597,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106863,10 +106963,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Base Toulon",
       "location_en": "Naval Base Toulon",
-      "lat": 43.104,
-      "lon": 6.029,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 43.192,
+      "lon": 6.027,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106882,10 +106982,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Karwar",
       "location_en": "Arabian Sea, Karwar",
-      "lat": 13.579,
-      "lon": 72.442,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 13.56,
+      "lon": 72.401,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106901,10 +107001,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Mumbai",
       "location_en": "Arabian Sea, Mumbai",
-      "lat": 18.912,
-      "lon": 72.78,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.832,
+      "lon": 72.83,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106920,10 +107020,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Den Helder, Netherlands",
       "location_en": "Den Helder, Netherlands",
-      "lat": 52.889,
-      "lon": 4.741,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 52.989,
+      "lon": 4.724,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106939,10 +107039,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Den Helder, Netherlands",
       "location_en": "Den Helder, Netherlands",
-      "lat": 52.904,
-      "lon": 4.731,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 52.879,
+      "lon": 4.714,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106958,10 +107058,10 @@
       "source_url": "https://www.iiss.org",
       "location": "CFB Esquimalt, British Columbia",
       "location_en": "CFB Esquimalt, British Columbia",
-      "lat": 48.503,
-      "lon": -123.457,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 48.408,
+      "lon": -123.527,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106977,10 +107077,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Halifax, Nova Scotia",
       "location_en": "Halifax, Nova Scotia",
-      "lat": 44.702,
-      "lon": -63.474,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 44.593,
+      "lon": -63.598,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -106996,10 +107096,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Talcahuano, Chile",
       "location_en": "Talcahuano, Chile",
-      "lat": -36.598,
-      "lon": -73.906,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -36.452,
+      "lon": -73.981,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107015,10 +107115,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Talcahuano, Chile",
       "location_en": "Talcahuano, Chile",
-      "lat": -36.614,
-      "lon": -74.264,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -36.643,
+      "lon": -74.101,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107034,10 +107134,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Eastern Mediterranean",
       "location_en": "Eastern Mediterranean",
-      "lat": 32.744,
-      "lon": 34.429,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 32.705,
+      "lon": 34.433,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107053,10 +107153,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Eastern Mediterranean",
       "location_en": "Eastern Mediterranean",
-      "lat": 32.59,
-      "lon": 34.359,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 32.696,
+      "lon": 34.473,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107072,10 +107172,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Strait of Malacca, Singapore",
       "location_en": "Strait of Malacca, Singapore",
-      "lat": 1.373,
-      "lon": 103.796,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 1.327,
+      "lon": 103.709,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107091,10 +107191,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Strait of Malacca, Singapore",
       "location_en": "Strait of Malacca, Singapore",
-      "lat": 1.21,
-      "lon": 103.794,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 1.295,
+      "lon": 103.789,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107110,10 +107210,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South China Sea, Kota Kinabalu",
       "location_en": "South China Sea, Kota Kinabalu",
-      "lat": 4.919,
-      "lon": 118.047,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 5.011,
+      "lon": 118.009,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107129,10 +107229,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Setubal, Portugal",
       "location_en": "Setubal, Portugal",
-      "lat": 38.44,
-      "lon": -8.826,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 38.426,
+      "lon": -8.904,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107148,10 +107248,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Jinhae",
       "location_en": "Sea of Japan, Jinhae",
-      "lat": 34.908,
-      "lon": 129.27,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.921,
+      "lon": 129.262,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107167,10 +107267,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Jinhae",
       "location_en": "Sea of Japan, Jinhae",
-      "lat": 34.868,
-      "lon": 128.988,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.706,
+      "lon": 128.987,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107186,10 +107286,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Philippine Sea, Taiwan",
       "location_en": "Philippine Sea, Taiwan",
-      "lat": 23.584,
-      "lon": 122.013,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 23.402,
+      "lon": 122.016,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107205,10 +107305,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Philippine Sea, Taiwan",
       "location_en": "Philippine Sea, Taiwan",
-      "lat": 23.701,
-      "lon": 122.186,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 23.675,
+      "lon": 122.181,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107224,10 +107324,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Eastern Mediterranean",
       "location_en": "Eastern Mediterranean",
-      "lat": 31.903,
-      "lon": 28.922,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 32.012,
+      "lon": 28.987,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107243,10 +107343,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South Atlantic, Mar del Plata",
       "location_en": "South Atlantic, Mar del Plata",
-      "lat": -38.457,
-      "lon": -58.469,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -38.453,
+      "lon": -58.422,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107262,10 +107362,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South Pacific, Callao",
       "location_en": "South Pacific, Callao",
-      "lat": -11.53,
-      "lon": -78.561,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -11.482,
+      "lon": -78.554,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107281,10 +107381,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Caribbean Sea, Cartagena",
       "location_en": "Caribbean Sea, Cartagena",
-      "lat": 11.059,
-      "lon": -76.402,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 11.077,
+      "lon": -76.577,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107300,10 +107400,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Caribbean Sea, Puerto Cabello",
       "location_en": "Caribbean Sea, Puerto Cabello",
-      "lat": 11.465,
-      "lon": -67.539,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 11.584,
+      "lon": -67.489,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107319,10 +107419,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Golcuk, Sea of Marmara",
       "location_en": "Golcuk, Sea of Marmara",
-      "lat": 40.643,
-      "lon": 29.885,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 40.788,
+      "lon": 29.859,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107338,10 +107438,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Izmit, Turkey",
       "location_en": "Izmit, Turkey",
-      "lat": 40.67,
-      "lon": 30.463,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 40.557,
+      "lon": 30.362,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107357,10 +107457,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Aegean Sea, Salamis",
       "location_en": "Aegean Sea, Salamis",
-      "lat": 38.011,
-      "lon": 23.4,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.908,
+      "lon": 23.578,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107376,10 +107476,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Spencer Gulf, Adelaide",
       "location_en": "Spencer Gulf, Adelaide",
-      "lat": -34.83,
-      "lon": 138.633,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -34.837,
+      "lon": 138.535,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107395,10 +107495,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific Ocean, Kure",
       "location_en": "Pacific Ocean, Kure",
-      "lat": 34.28,
-      "lon": 132.557,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.263,
+      "lon": 132.584,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107414,10 +107514,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Yokosuka",
       "location_en": "Pacific, Yokosuka",
-      "lat": 35.387,
-      "lon": 139.669,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.447,
+      "lon": 139.637,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107434,9 +107534,9 @@
       "location": "Baltic Sea, Karlskrona",
       "location_en": "Baltic Sea, Karlskrona",
       "lat": 58.904,
-      "lon": 18.463,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lon": 18.475,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107452,10 +107552,10 @@
       "source_url": "https://www.iiss.org",
       "location": "North Sea, Bergen",
       "location_en": "North Sea, Bergen",
-      "lat": 60.322,
-      "lon": 5.403,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 60.498,
+      "lon": 5.417,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107471,10 +107571,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap-Bangor, Washington",
       "location_en": "NSWC Kitsap-Bangor, Washington",
-      "lat": 47.717,
-      "lon": -122.811,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.732,
+      "lon": -122.688,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107490,10 +107590,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Kings Bay, Georgia",
       "location_en": "Kings Bay, Georgia",
-      "lat": 30.752,
-      "lon": -81.548,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 30.874,
+      "lon": -81.441,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107509,10 +107609,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap-Bangor, Washington",
       "location_en": "NSWC Kitsap-Bangor, Washington",
-      "lat": 47.703,
-      "lon": -122.775,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.795,
+      "lon": -122.833,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107528,10 +107628,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap-Bangor, Washington",
       "location_en": "NSWC Kitsap-Bangor, Washington",
-      "lat": 47.809,
-      "lon": -122.788,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.803,
+      "lon": -122.674,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107547,10 +107647,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Kings Bay, Georgia",
       "location_en": "Kings Bay, Georgia",
-      "lat": 30.83,
-      "lon": -81.576,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 30.712,
+      "lon": -81.43,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107566,10 +107666,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap-Bangor, Washington",
       "location_en": "NSWC Kitsap-Bangor, Washington",
-      "lat": 47.714,
-      "lon": -122.793,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.774,
+      "lon": -122.637,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107585,10 +107685,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap-Bangor, Washington",
       "location_en": "NSWC Kitsap-Bangor, Washington",
-      "lat": 47.791,
-      "lon": -122.735,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.725,
+      "lon": -122.843,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107604,10 +107704,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Kings Bay, Georgia",
       "location_en": "Kings Bay, Georgia",
-      "lat": 30.826,
-      "lon": -81.558,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 30.864,
+      "lon": -81.401,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107623,10 +107723,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Kings Bay, Georgia",
       "location_en": "Kings Bay, Georgia",
-      "lat": 30.874,
-      "lon": -81.422,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 30.902,
+      "lon": -81.56,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107642,10 +107742,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap-Bangor, Washington",
       "location_en": "NSWC Kitsap-Bangor, Washington",
-      "lat": 47.707,
-      "lon": -122.726,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.869,
+      "lon": -122.806,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107661,10 +107761,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Kings Bay, Georgia",
       "location_en": "Kings Bay, Georgia",
-      "lat": 30.775,
-      "lon": -81.49,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 30.779,
+      "lon": -81.547,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107680,10 +107780,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap-Bangor, Washington",
       "location_en": "NSWC Kitsap-Bangor, Washington",
-      "lat": 47.74,
-      "lon": -122.824,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.842,
+      "lon": -122.752,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107699,10 +107799,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Kings Bay, Georgia",
       "location_en": "Kings Bay, Georgia",
-      "lat": 30.737,
-      "lon": -81.48,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 30.702,
+      "lon": -81.6,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107718,10 +107818,10 @@
       "source_url": "https://www.iiss.org",
       "location": "NSWC Kitsap-Bangor, Washington",
       "location_en": "NSWC Kitsap-Bangor, Washington",
-      "lat": 47.664,
-      "lon": -122.868,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 47.742,
+      "lon": -122.706,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107737,10 +107837,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.287,
-      "lon": -157.885,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.388,
+      "lon": -158.047,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107756,10 +107856,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.406,
-      "lon": -157.965,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.395,
+      "lon": -157.987,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107775,10 +107875,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Groton, Connecticut",
       "location_en": "Groton, Connecticut",
-      "lat": 41.329,
-      "lon": -72.146,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 41.376,
+      "lon": -72.188,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107794,10 +107894,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.772,
-      "lon": -76.335,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.883,
+      "lon": -76.317,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107813,10 +107913,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Apra Harbor, Guam",
       "location_en": "Apra Harbor, Guam",
-      "lat": 13.38,
-      "lon": 144.766,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 13.499,
+      "lon": 144.71,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107832,10 +107932,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.29,
-      "lon": -158.02,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.34,
+      "lon": -158.058,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107851,10 +107951,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.777,
-      "lon": -76.238,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.879,
+      "lon": -76.351,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107870,10 +107970,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.906,
-      "lon": -76.406,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.774,
+      "lon": -76.325,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107889,10 +107989,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Apra Harbor, Guam",
       "location_en": "Apra Harbor, Guam",
-      "lat": 13.384,
-      "lon": 144.746,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 13.374,
+      "lon": 144.621,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107908,10 +108008,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Groton, Connecticut",
       "location_en": "Groton, Connecticut",
-      "lat": 41.422,
-      "lon": -72.162,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 41.279,
+      "lon": -72.016,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107927,10 +108027,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.335,
-      "lon": -157.957,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.32,
+      "lon": -158.032,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107946,10 +108046,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.843,
-      "lon": -76.21,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.787,
+      "lon": -76.215,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107965,10 +108065,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Groton, Connecticut",
       "location_en": "Groton, Connecticut",
-      "lat": 41.263,
-      "lon": -72.184,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 41.286,
+      "lon": -72.156,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -107984,10 +108084,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.771,
-      "lon": -76.331,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.906,
+      "lon": -76.373,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108003,10 +108103,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Apra Harbor, Guam",
       "location_en": "Apra Harbor, Guam",
-      "lat": 13.351,
+      "lat": 13.491,
       "lon": 144.662,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108022,10 +108122,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Groton, Connecticut",
       "location_en": "Groton, Connecticut",
-      "lat": 41.318,
-      "lon": -72.168,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 41.286,
+      "lon": -72.057,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108041,10 +108141,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.911,
-      "lon": -76.339,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.926,
+      "lon": -76.235,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108060,10 +108160,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.302,
-      "lon": -157.889,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.319,
+      "lon": -157.992,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108079,10 +108179,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Apra Harbor, Guam",
       "location_en": "Apra Harbor, Guam",
-      "lat": 13.479,
-      "lon": 144.581,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 13.533,
+      "lon": 144.622,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108098,10 +108198,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Groton, Connecticut",
       "location_en": "Groton, Connecticut",
-      "lat": 41.398,
-      "lon": -72.115,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 41.48,
+      "lon": -72.174,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108117,10 +108217,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.821,
-      "lon": -76.267,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.806,
+      "lon": -76.274,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108136,10 +108236,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.428,
-      "lon": -158.067,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.39,
+      "lon": -157.918,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108155,10 +108255,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Apra Harbor, Guam",
       "location_en": "Apra Harbor, Guam",
-      "lat": 13.461,
-      "lon": 144.74,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 13.528,
+      "lon": 144.606,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108174,10 +108274,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.858,
-      "lon": -76.373,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.853,
+      "lon": -76.268,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108193,10 +108293,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.293,
-      "lon": -157.887,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.316,
+      "lon": -158.013,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108212,10 +108312,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Groton, Connecticut",
       "location_en": "Groton, Connecticut",
-      "lat": 41.297,
-      "lon": -72.0,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 41.291,
+      "lon": -72.114,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108231,10 +108331,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.891,
-      "lon": -76.351,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.844,
+      "lon": -76.364,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108250,10 +108350,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Groton, Connecticut",
       "location_en": "Groton, Connecticut",
-      "lat": 41.283,
-      "lon": -72.126,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 41.397,
+      "lon": -72.068,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108269,10 +108369,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.309,
-      "lon": -158.037,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.448,
+      "lon": -158.027,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108288,10 +108388,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.84,
-      "lon": -76.238,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.896,
+      "lon": -76.397,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108307,10 +108407,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Apra Harbor, Guam",
       "location_en": "Apra Harbor, Guam",
-      "lat": 13.506,
-      "lon": 144.61,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 13.539,
+      "lon": 144.656,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108326,10 +108426,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.912,
-      "lon": -76.311,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.814,
+      "lon": -76.236,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108345,10 +108445,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Groton, Connecticut",
       "location_en": "Groton, Connecticut",
-      "lat": 41.333,
-      "lon": -72.099,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 41.469,
+      "lon": -72.161,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108364,10 +108464,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Station Norfolk, Virginia",
       "location_en": "Naval Station Norfolk, Virginia",
-      "lat": 36.873,
-      "lon": -76.367,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.883,
+      "lon": -76.326,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108383,10 +108483,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.299,
-      "lon": -158.004,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.383,
+      "lon": -157.912,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108402,10 +108502,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pearl Harbor, Hawaii",
       "location_en": "Pearl Harbor, Hawaii",
-      "lat": 21.338,
-      "lon": -157.883,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 21.381,
+      "lon": -158.011,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108421,10 +108521,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Apra Harbor, Guam",
       "location_en": "Apra Harbor, Guam",
-      "lat": 13.549,
-      "lon": 144.564,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 13.444,
+      "lon": 144.573,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108440,10 +108540,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Vilyuchinsk, Pacific",
       "location_en": "Vilyuchinsk, Pacific",
-      "lat": 52.879,
-      "lon": 158.806,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 52.915,
+      "lon": 158.69,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108459,10 +108559,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Vilyuchinsk, Pacific",
       "location_en": "Vilyuchinsk, Pacific",
-      "lat": 52.943,
-      "lon": 158.583,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 52.97,
+      "lon": 158.679,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108478,10 +108578,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Gadzhievo",
       "location_en": "Barents Sea, Gadzhievo",
-      "lat": 69.168,
-      "lon": 33.217,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 69.05,
+      "lon": 33.223,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108497,10 +108597,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Gadzhievo",
       "location_en": "Barents Sea, Gadzhievo",
-      "lat": 69.491,
-      "lon": 32.895,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 69.52,
+      "lon": 32.888,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108516,10 +108616,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Gadzhievo",
       "location_en": "Barents Sea, Gadzhievo",
-      "lat": 69.627,
+      "lat": 69.533,
       "lon": 33.008,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108535,10 +108635,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Gadzhievo",
       "location_en": "Barents Sea, Gadzhievo",
-      "lat": 69.492,
-      "lon": 32.833,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 69.558,
+      "lon": 32.78,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108554,10 +108654,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Gadzhievo",
       "location_en": "Barents Sea, Gadzhievo",
-      "lat": 69.381,
-      "lon": 33.19,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 69.409,
+      "lon": 33.166,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108573,10 +108673,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Vilyuchinsk, Pacific",
       "location_en": "Vilyuchinsk, Pacific",
-      "lat": 52.99,
-      "lon": 158.745,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 52.986,
+      "lon": 158.659,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108592,10 +108692,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Severomorsk",
       "location_en": "Barents Sea, Severomorsk",
-      "lat": 68.906,
-      "lon": 33.128,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 68.934,
+      "lon": 33.003,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108612,9 +108712,9 @@
       "location": "Rybachiy, Pacific Fleet",
       "location_en": "Rybachiy, Pacific Fleet",
       "lat": 52.834,
-      "lon": 158.542,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lon": 158.603,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108630,10 +108730,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Severomorsk",
       "location_en": "Barents Sea, Severomorsk",
-      "lat": 68.994,
-      "lon": 33.441,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 68.967,
+      "lon": 33.341,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108649,10 +108749,29 @@
       "source_url": "https://www.iiss.org",
       "location": "Barents Sea, Severomorsk",
       "location_en": "Barents Sea, Severomorsk",
-      "lat": 69.012,
-      "lon": 33.363,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 68.96,
+      "lon": 33.223,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
+      "priority": 1
+    },
+    {
+      "id": "baseline_rus_gepard",
+      "is_baseline": true,
+      "sub_id": "rus_gepard",
+      "sub_name": "RUS GEPARD",
+      "title": "Position estimée — Barents Sea, Severomorsk",
+      "title_en": "Estimated Position — Barents Sea, Severomorsk",
+      "summary": "Position de base estimée pour ce sous-marin selon les dernières données publiques (IISS Military Balance 2025, sources OSINT). Cette position est approximative et basée sur le port d'attache ou la zone de patrouille connue.",
+      "summary_en": "Estimated baseline position for this submarine based on latest public data (IISS Military Balance 2025, OSINT sources). This position is approximate and based on the known homeport or patrol area.",
+      "source": "IISS Military Balance 2025 / OSINT",
+      "source_url": "https://www.iiss.org",
+      "location": "Barents Sea, Severomorsk",
+      "location_en": "Barents Sea, Severomorsk",
+      "lat": 69.102,
+      "lon": 33.448,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108668,10 +108787,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Vladivostok, Pacific Fleet",
       "location_en": "Vladivostok, Pacific Fleet",
-      "lat": 42.188,
-      "lon": 131.963,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 42.005,
+      "lon": 131.837,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108687,10 +108806,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Black Sea",
       "location_en": "Black Sea",
-      "lat": 44.502,
-      "lon": 33.636,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 44.591,
+      "lon": 33.57,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108706,10 +108825,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Black Sea",
       "location_en": "Black Sea",
-      "lat": 44.676,
-      "lon": 33.511,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 44.679,
+      "lon": 33.52,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108725,10 +108844,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Black Sea",
       "location_en": "Black Sea",
-      "lat": 44.682,
-      "lon": 33.503,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 44.667,
+      "lon": 33.405,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108744,10 +108863,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Vladivostok, Pacific Fleet",
       "location_en": "Vladivostok, Pacific Fleet",
-      "lat": 42.104,
-      "lon": 131.958,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 42.115,
+      "lon": 131.853,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108763,10 +108882,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Vladivostok, Pacific Fleet",
       "location_en": "Vladivostok, Pacific Fleet",
-      "lat": 42.049,
-      "lon": 131.839,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 42.21,
+      "lon": 131.914,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108782,10 +108901,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Yulin Base, Hainan",
       "location_en": "Yulin Base, Hainan",
-      "lat": 18.162,
-      "lon": 109.57,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.179,
+      "lon": 109.468,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108801,10 +108920,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Yulin Base, Hainan",
       "location_en": "Yulin Base, Hainan",
-      "lat": 18.251,
-      "lon": 109.482,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.169,
+      "lon": 109.417,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108820,10 +108939,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South China Sea",
       "location_en": "South China Sea",
-      "lat": 18.288,
-      "lon": 109.509,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.256,
+      "lon": 109.6,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108839,10 +108958,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South China Sea",
       "location_en": "South China Sea",
-      "lat": 22.381,
-      "lon": 113.902,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 22.342,
+      "lon": 113.974,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108858,10 +108977,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South China Sea",
       "location_en": "South China Sea",
-      "lat": 22.18,
-      "lon": 113.901,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 22.307,
+      "lon": 113.984,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108877,10 +108996,10 @@
       "source_url": "https://www.iiss.org",
       "location": "East China Sea",
       "location_en": "East China Sea",
-      "lat": 25.179,
-      "lon": 121.721,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 25.029,
+      "lon": 121.704,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108896,10 +109015,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Yulin Base, Hainan",
       "location_en": "Yulin Base, Hainan",
-      "lat": 18.335,
-      "lon": 109.58,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.269,
+      "lon": 109.537,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108915,10 +109034,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South China Sea",
       "location_en": "South China Sea",
-      "lat": 20.029,
-      "lon": 110.139,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 20.204,
+      "lon": 110.24,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108934,10 +109053,10 @@
       "source_url": "https://www.iiss.org",
       "location": "East China Sea",
       "location_en": "East China Sea",
-      "lat": 25.108,
-      "lon": 121.674,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 25.036,
+      "lon": 121.749,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108953,10 +109072,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMNB Clyde, Faslane",
       "location_en": "HMNB Clyde, Faslane",
-      "lat": 56.065,
-      "lon": -4.721,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 56.08,
+      "lon": -4.754,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108972,10 +109091,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMNB Clyde, Faslane",
       "location_en": "HMNB Clyde, Faslane",
-      "lat": 56.01,
-      "lon": -4.835,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 56.051,
+      "lon": -4.837,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -108991,10 +109110,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMNB Clyde, Faslane",
       "location_en": "HMNB Clyde, Faslane",
-      "lat": 55.995,
-      "lon": -4.835,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 56.149,
+      "lon": -4.895,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109010,10 +109129,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMNB Clyde, Faslane",
       "location_en": "HMNB Clyde, Faslane",
-      "lat": 56.029,
-      "lon": -4.733,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 55.991,
+      "lon": -4.847,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109029,10 +109148,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Base Toulon",
       "location_en": "Naval Base Toulon",
-      "lat": 43.072,
-      "lon": 5.918,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 43.13,
+      "lon": 5.859,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109048,10 +109167,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Naval Base Toulon",
       "location_en": "Naval Base Toulon",
-      "lat": 43.111,
-      "lon": 5.989,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 43.197,
+      "lon": 5.875,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109067,10 +109186,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Karwar",
       "location_en": "Arabian Sea, Karwar",
-      "lat": 15.378,
-      "lon": 73.767,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 15.396,
+      "lon": 73.88,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109086,10 +109205,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Mumbai",
       "location_en": "Arabian Sea, Mumbai",
-      "lat": 18.879,
-      "lon": 72.734,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.942,
+      "lon": 72.87,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109105,10 +109224,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Mumbai",
       "location_en": "Arabian Sea, Mumbai",
-      "lat": 18.837,
-      "lon": 72.854,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 19.005,
+      "lon": 72.852,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109124,10 +109243,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Karwar",
       "location_en": "Arabian Sea, Karwar",
-      "lat": 15.428,
-      "lon": 73.882,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 15.485,
+      "lon": 73.874,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109143,10 +109262,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Mumbai",
       "location_en": "Arabian Sea, Mumbai",
-      "lat": 19.023,
-      "lon": 72.811,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.941,
+      "lon": 72.862,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109162,10 +109281,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Karwar",
       "location_en": "Arabian Sea, Karwar",
-      "lat": 15.386,
-      "lon": 73.702,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 15.37,
+      "lon": 73.817,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109181,10 +109300,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Karwar",
       "location_en": "Arabian Sea, Karwar",
-      "lat": 14.801,
-      "lon": 74.026,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 14.876,
+      "lon": 74.049,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109200,10 +109319,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Mumbai",
       "location_en": "Arabian Sea, Mumbai",
-      "lat": 18.928,
-      "lon": 72.786,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.845,
+      "lon": 72.688,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109219,10 +109338,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Mumbai",
       "location_en": "Arabian Sea, Mumbai",
-      "lat": 19.033,
-      "lon": 72.768,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 18.874,
+      "lon": 72.766,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109239,9 +109358,9 @@
       "location": "Arabian Sea, Karwar",
       "location_en": "Arabian Sea, Karwar",
       "lat": 14.77,
-      "lon": 74.026,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lon": 74.166,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109257,10 +109376,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Jinhae",
       "location_en": "Sea of Japan, Jinhae",
-      "lat": 34.975,
-      "lon": 129.109,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.081,
+      "lon": 128.984,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109276,10 +109395,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Jinhae",
       "location_en": "Sea of Japan, Jinhae",
-      "lat": 34.894,
-      "lon": 129.073,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.763,
+      "lon": 129.035,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109295,10 +109414,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Jinhae",
       "location_en": "Sea of Japan, Jinhae",
-      "lat": 34.847,
-      "lon": 128.943,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.793,
+      "lon": 129.097,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109314,10 +109433,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Jinhae",
       "location_en": "Sea of Japan, Jinhae",
-      "lat": 34.726,
-      "lon": 129.03,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.754,
+      "lon": 128.865,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109333,10 +109452,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Jinhae",
       "location_en": "Sea of Japan, Jinhae",
-      "lat": 35.098,
-      "lon": 128.963,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.11,
+      "lon": 129.132,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109352,10 +109471,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Jinhae",
       "location_en": "Sea of Japan, Jinhae",
-      "lat": 34.872,
-      "lon": 128.973,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.86,
+      "lon": 128.984,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109371,10 +109490,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Jinhae",
       "location_en": "Sea of Japan, Jinhae",
-      "lat": 35.022,
-      "lon": 128.989,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.095,
+      "lon": 129.114,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109390,10 +109509,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Jinhae",
       "location_en": "Sea of Japan, Jinhae",
-      "lat": 34.948,
-      "lon": 128.969,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.988,
+      "lon": 129.084,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109409,10 +109528,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Kure",
       "location_en": "Pacific, Kure",
-      "lat": 34.309,
-      "lon": 132.466,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.238,
+      "lon": 132.563,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109428,10 +109547,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Yokosuka",
       "location_en": "Pacific, Yokosuka",
-      "lat": 35.509,
-      "lon": 139.65,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.457,
+      "lon": 139.642,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109447,10 +109566,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Kure",
       "location_en": "Pacific, Kure",
-      "lat": 34.207,
-      "lon": 132.498,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.257,
+      "lon": 132.501,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109466,10 +109585,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Yokosuka",
       "location_en": "Pacific, Yokosuka",
-      "lat": 35.399,
-      "lon": 139.703,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.351,
+      "lon": 139.628,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109485,10 +109604,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Kure",
       "location_en": "Pacific, Kure",
-      "lat": 34.206,
-      "lon": 132.48,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.13,
+      "lon": 132.473,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109504,10 +109623,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Yokosuka",
       "location_en": "Pacific, Yokosuka",
-      "lat": 35.528,
-      "lon": 139.705,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.501,
+      "lon": 139.625,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109523,10 +109642,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Kure",
       "location_en": "Pacific, Kure",
-      "lat": 34.199,
-      "lon": 132.546,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.215,
+      "lon": 132.439,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109542,10 +109661,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Yokosuka",
       "location_en": "Pacific, Yokosuka",
-      "lat": 35.473,
-      "lon": 139.595,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.469,
+      "lon": 139.566,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109561,10 +109680,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Kure",
       "location_en": "Pacific, Kure",
-      "lat": 34.333,
-      "lon": 132.51,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.32,
+      "lon": 132.598,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109580,10 +109699,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Yokosuka",
       "location_en": "Pacific, Yokosuka",
-      "lat": 35.472,
-      "lon": 139.673,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.491,
+      "lon": 139.543,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109599,10 +109718,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Kure",
       "location_en": "Pacific, Kure",
-      "lat": 34.27,
-      "lon": 132.364,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 34.102,
+      "lon": 132.548,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109618,10 +109737,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Yokosuka",
       "location_en": "Pacific, Yokosuka",
-      "lat": 35.372,
-      "lon": 139.643,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 35.483,
+      "lon": 139.707,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109637,10 +109756,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Baltic Sea, Kiel",
       "location_en": "Baltic Sea, Kiel",
-      "lat": 54.251,
-      "lon": 10.24,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 54.385,
+      "lon": 10.267,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109656,10 +109775,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Baltic Sea, Kiel",
       "location_en": "Baltic Sea, Kiel",
-      "lat": 54.322,
-      "lon": 10.085,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 54.27,
+      "lon": 10.21,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109675,10 +109794,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Baltic Sea, Kiel",
       "location_en": "Baltic Sea, Kiel",
-      "lat": 54.397,
-      "lon": 10.075,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 54.396,
+      "lon": 10.08,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109694,10 +109813,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Baltic Sea, Kiel",
       "location_en": "Baltic Sea, Kiel",
-      "lat": 54.235,
-      "lon": 10.048,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 54.218,
+      "lon": 10.166,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109713,10 +109832,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Tyrrhenian Sea, Naples",
       "location_en": "Tyrrhenian Sea, Naples",
-      "lat": 40.805,
-      "lon": 14.26,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 40.75,
+      "lon": 14.278,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109732,10 +109851,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Ionian Sea, Augusta",
       "location_en": "Ionian Sea, Augusta",
-      "lat": 37.207,
-      "lon": 15.245,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.199,
+      "lon": 15.275,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109751,10 +109870,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Ionian Sea, Augusta",
       "location_en": "Ionian Sea, Augusta",
-      "lat": 37.184,
-      "lon": 15.23,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.212,
+      "lon": 15.324,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109770,10 +109889,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Ionian Sea, Augusta",
       "location_en": "Ionian Sea, Augusta",
-      "lat": 36.924,
-      "lon": 15.524,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.929,
+      "lon": 15.496,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109789,10 +109908,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMAS Stirling, Perth",
       "location_en": "HMAS Stirling, Perth",
-      "lat": -31.948,
-      "lon": 115.935,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -31.906,
+      "lon": 115.963,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109808,10 +109927,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMAS Stirling, Perth",
       "location_en": "HMAS Stirling, Perth",
-      "lat": -31.865,
-      "lon": 116.066,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -31.794,
+      "lon": 115.971,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109827,10 +109946,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMAS Stirling, Perth",
       "location_en": "HMAS Stirling, Perth",
-      "lat": -31.901,
-      "lon": 115.921,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -31.882,
+      "lon": 115.856,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109846,10 +109965,10 @@
       "source_url": "https://www.iiss.org",
       "location": "HMAS Stirling, Perth",
       "location_en": "HMAS Stirling, Perth",
-      "lat": -31.884,
-      "lon": 116.043,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -31.869,
+      "lon": 116.006,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109865,10 +109984,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Aegean Sea, Salamis",
       "location_en": "Aegean Sea, Salamis",
-      "lat": 37.942,
-      "lon": 23.42,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.89,
+      "lon": 23.449,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109884,10 +110003,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Aegean Sea, Salamis",
       "location_en": "Aegean Sea, Salamis",
-      "lat": 38.043,
-      "lon": 23.54,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.915,
+      "lon": 23.435,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109903,10 +110022,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Aegean Sea, Salamis",
       "location_en": "Aegean Sea, Salamis",
-      "lat": 37.931,
-      "lon": 23.529,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 38.005,
+      "lon": 23.44,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109922,10 +110041,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Aegean Sea, Salamis",
       "location_en": "Aegean Sea, Salamis",
-      "lat": 37.844,
-      "lon": 23.46,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.827,
+      "lon": 23.506,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109941,10 +110060,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Aegean Sea, Salamis",
       "location_en": "Aegean Sea, Salamis",
-      "lat": 37.935,
-      "lon": 23.436,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 37.895,
+      "lon": 23.405,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109960,10 +110079,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Golcuk, Sea of Marmara",
       "location_en": "Golcuk, Sea of Marmara",
-      "lat": 40.644,
-      "lon": 29.939,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 40.743,
+      "lon": 29.846,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109979,10 +110098,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Golcuk, Sea of Marmara",
       "location_en": "Golcuk, Sea of Marmara",
-      "lat": 40.771,
-      "lon": 29.931,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 40.835,
+      "lon": 29.998,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -109998,10 +110117,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Golcuk, Sea of Marmara",
       "location_en": "Golcuk, Sea of Marmara",
-      "lat": 40.72,
-      "lon": 29.94,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 40.75,
+      "lon": 29.827,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110017,10 +110136,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Golcuk, Sea of Marmara",
       "location_en": "Golcuk, Sea of Marmara",
-      "lat": 40.691,
-      "lon": 29.799,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 40.638,
+      "lon": 29.841,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110036,10 +110155,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Golcuk, Sea of Marmara",
       "location_en": "Golcuk, Sea of Marmara",
-      "lat": 40.778,
-      "lon": 30.01,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 40.712,
+      "lon": 29.866,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110055,10 +110174,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Den Helder, Netherlands",
       "location_en": "Den Helder, Netherlands",
-      "lat": 53.025,
-      "lon": 4.769,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 52.933,
+      "lon": 4.69,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110074,10 +110193,10 @@
       "source_url": "https://www.iiss.org",
       "location": "North Sea, Bergen",
       "location_en": "North Sea, Bergen",
-      "lat": 60.287,
-      "lon": 5.207,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 60.421,
+      "lon": 5.338,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110093,10 +110212,10 @@
       "source_url": "https://www.iiss.org",
       "location": "North Sea, Bergen",
       "location_en": "North Sea, Bergen",
-      "lat": 60.378,
-      "lon": 5.313,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 60.346,
+      "lon": 5.264,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110112,10 +110231,10 @@
       "source_url": "https://www.iiss.org",
       "location": "North Sea, Bergen",
       "location_en": "North Sea, Bergen",
-      "lat": 60.433,
-      "lon": 5.353,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 60.404,
+      "lon": 5.334,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110131,10 +110250,10 @@
       "source_url": "https://www.iiss.org",
       "location": "North Sea, Bergen",
       "location_en": "North Sea, Bergen",
-      "lat": 60.538,
-      "lon": 5.456,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 60.448,
+      "lon": 5.321,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110150,10 +110269,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Baltic Sea, Stockholm",
       "location_en": "Baltic Sea, Stockholm",
-      "lat": 59.289,
-      "lon": 18.082,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 59.33,
+      "lon": 18.169,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110169,10 +110288,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Baltic Sea, Karlskrona",
       "location_en": "Baltic Sea, Karlskrona",
-      "lat": 55.587,
-      "lon": 14.174,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 55.684,
+      "lon": 14.2,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110188,10 +110307,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Baltic Sea, Stockholm",
       "location_en": "Baltic Sea, Stockholm",
-      "lat": 59.056,
-      "lon": 18.598,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 59.029,
+      "lon": 18.586,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110207,10 +110326,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Guanabara Bay, Rio de Janeiro",
       "location_en": "Guanabara Bay, Rio de Janeiro",
-      "lat": -22.925,
-      "lon": -43.065,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -22.902,
+      "lon": -43.079,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110226,10 +110345,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Guanabara Bay, Rio de Janeiro",
       "location_en": "Guanabara Bay, Rio de Janeiro",
-      "lat": -22.89,
-      "lon": -43.053,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -22.933,
+      "lon": -43.073,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110245,10 +110364,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Guanabara Bay, Rio de Janeiro",
       "location_en": "Guanabara Bay, Rio de Janeiro",
-      "lat": -22.823,
-      "lon": -43.081,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -22.873,
+      "lon": -43.076,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110264,10 +110383,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Guanabara Bay, Rio de Janeiro",
       "location_en": "Guanabara Bay, Rio de Janeiro",
-      "lat": -22.97,
-      "lon": -43.088,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -22.954,
+      "lon": -43.171,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110283,10 +110402,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Guanabara Bay, Rio de Janeiro",
       "location_en": "Guanabara Bay, Rio de Janeiro",
-      "lat": -22.998,
-      "lon": -43.146,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -22.927,
+      "lon": -43.103,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110302,10 +110421,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Talcahuano, Chile",
       "location_en": "Talcahuano, Chile",
-      "lat": -36.533,
-      "lon": -73.932,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -36.532,
+      "lon": -74.086,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110321,10 +110440,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Talcahuano, Chile",
       "location_en": "Talcahuano, Chile",
-      "lat": -36.459,
-      "lon": -74.049,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -36.575,
+      "lon": -74.044,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110340,10 +110459,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South Pacific, Callao",
       "location_en": "South Pacific, Callao",
-      "lat": -11.561,
-      "lon": -78.445,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -11.61,
+      "lon": -78.529,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110359,10 +110478,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South Pacific, Callao",
       "location_en": "South Pacific, Callao",
-      "lat": -11.47,
-      "lon": -78.569,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -11.642,
+      "lon": -78.485,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110378,10 +110497,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South Pacific, Callao",
       "location_en": "South Pacific, Callao",
-      "lat": -11.42,
-      "lon": -78.396,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -11.481,
+      "lon": -78.459,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110397,10 +110516,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Caribbean Sea, Cartagena",
       "location_en": "Caribbean Sea, Cartagena",
-      "lat": 11.106,
-      "lon": -76.52,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 11.028,
+      "lon": -76.516,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110416,10 +110535,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Caribbean Sea, Puerto Cabello",
       "location_en": "Caribbean Sea, Puerto Cabello",
-      "lat": 11.53,
-      "lon": -67.597,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 11.535,
+      "lon": -67.454,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110435,10 +110554,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South Atlantic, Mar del Plata",
       "location_en": "South Atlantic, Mar del Plata",
-      "lat": -38.58,
-      "lon": -58.53,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -38.563,
+      "lon": -58.438,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110454,10 +110573,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Guayaquil",
       "location_en": "Pacific, Guayaquil",
-      "lat": -2.233,
-      "lon": -80.955,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -2.228,
+      "lon": -80.874,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110473,10 +110592,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Guayaquil",
       "location_en": "Pacific, Guayaquil",
-      "lat": -2.178,
-      "lon": -80.967,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -2.307,
+      "lon": -80.899,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110492,10 +110611,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Atlantic, Setubal",
       "location_en": "Atlantic, Setubal",
-      "lat": 38.504,
-      "lon": -8.954,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 38.497,
+      "lon": -8.872,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110511,10 +110630,10 @@
       "source_url": "https://www.iiss.org",
       "location": "CFB Esquimalt, British Columbia",
       "location_en": "CFB Esquimalt, British Columbia",
-      "lat": 49.344,
-      "lon": -123.169,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 49.391,
+      "lon": -123.007,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110530,10 +110649,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Eastern Mediterranean, Haifa",
       "location_en": "Eastern Mediterranean, Haifa",
-      "lat": 32.783,
-      "lon": 34.439,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 32.917,
+      "lon": 34.517,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110549,10 +110668,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Red Sea, Eilat",
       "location_en": "Red Sea, Eilat",
-      "lat": 29.587,
-      "lon": 34.981,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 29.523,
+      "lon": 34.928,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110568,10 +110687,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Eastern Mediterranean, Haifa",
       "location_en": "Eastern Mediterranean, Haifa",
-      "lat": 32.792,
-      "lon": 34.477,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 32.788,
+      "lon": 34.458,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110587,10 +110706,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Strait of Malacca, Singapore",
       "location_en": "Strait of Malacca, Singapore",
-      "lat": 1.269,
-      "lon": 103.694,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 1.266,
+      "lon": 103.788,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110606,10 +110725,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Strait of Malacca, Singapore",
       "location_en": "Strait of Malacca, Singapore",
-      "lat": 1.337,
-      "lon": 103.767,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 1.303,
+      "lon": 103.667,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110625,10 +110744,10 @@
       "source_url": "https://www.iiss.org",
       "location": "South China Sea, Kota Kinabalu",
       "location_en": "South China Sea, Kota Kinabalu",
-      "lat": 5.08,
-      "lon": 118.117,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 4.927,
+      "lon": 117.966,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110644,10 +110763,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Cam Ranh Bay, Vietnam",
       "location_en": "Cam Ranh Bay, Vietnam",
-      "lat": 11.877,
-      "lon": 109.199,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 11.859,
+      "lon": 109.268,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110663,10 +110782,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Cam Ranh Bay, Vietnam",
       "location_en": "Cam Ranh Bay, Vietnam",
-      "lat": 11.973,
-      "lon": 109.245,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 11.918,
+      "lon": 109.286,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110682,10 +110801,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Cam Ranh Bay, Vietnam",
       "location_en": "Cam Ranh Bay, Vietnam",
-      "lat": 11.846,
-      "lon": 109.181,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 11.856,
+      "lon": 109.153,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110701,10 +110820,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Cam Ranh Bay, Vietnam",
       "location_en": "Cam Ranh Bay, Vietnam",
-      "lat": 11.958,
-      "lon": 109.084,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 11.898,
+      "lon": 109.235,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110720,10 +110839,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Java Sea, Jakarta",
       "location_en": "Java Sea, Jakarta",
-      "lat": -6.027,
-      "lon": 106.9,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -6.025,
+      "lon": 106.792,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110739,10 +110858,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Java Sea, Jakarta",
       "location_en": "Java Sea, Jakarta",
-      "lat": -6.089,
-      "lon": 106.825,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -6.096,
+      "lon": 106.972,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110758,10 +110877,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Java Sea, Surabaya",
       "location_en": "Java Sea, Surabaya",
-      "lat": -7.293,
-      "lon": 112.791,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": -7.167,
+      "lon": 112.678,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110777,10 +110896,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Karachi",
       "location_en": "Arabian Sea, Karachi",
-      "lat": 24.81,
-      "lon": 67.03,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 24.852,
+      "lon": 67.037,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110796,10 +110915,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Arabian Sea, Karachi",
       "location_en": "Arabian Sea, Karachi",
-      "lat": 24.738,
-      "lon": 66.86,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 24.709,
+      "lon": 67.04,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110815,10 +110934,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Strait of Hormuz, Bandar Abbas",
       "location_en": "Strait of Hormuz, Bandar Abbas",
-      "lat": 27.134,
-      "lon": 56.389,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 27.244,
+      "lon": 56.305,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110834,10 +110953,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Strait of Hormuz, Bandar Abbas",
       "location_en": "Strait of Hormuz, Bandar Abbas",
-      "lat": 27.144,
-      "lon": 56.41,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 27.262,
+      "lon": 56.285,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110853,10 +110972,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Strait of Hormuz, Bandar Abbas",
       "location_en": "Strait of Hormuz, Bandar Abbas",
-      "lat": 27.121,
-      "lon": 56.282,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 27.213,
+      "lon": 56.334,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110872,10 +110991,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Strait of Hormuz",
       "location_en": "Strait of Hormuz",
-      "lat": 27.327,
-      "lon": 56.408,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 27.225,
+      "lon": 56.44,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110891,10 +111010,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Persian Gulf",
       "location_en": "Persian Gulf",
-      "lat": 26.631,
-      "lon": 53.825,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 26.533,
+      "lon": 53.868,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110910,10 +111029,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Persian Gulf",
       "location_en": "Persian Gulf",
-      "lat": 26.505,
-      "lon": 54.023,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 26.622,
+      "lon": 53.881,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110929,10 +111048,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Sinpo",
       "location_en": "Sea of Japan, Sinpo",
-      "lat": 40.144,
-      "lon": 128.515,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 40.026,
+      "lon": 128.478,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110948,10 +111067,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan, Sinpo",
       "location_en": "Sea of Japan, Sinpo",
-      "lat": 40.166,
-      "lon": 128.497,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 40.11,
+      "lon": 128.397,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110967,10 +111086,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan",
       "location_en": "Sea of Japan",
-      "lat": 39.873,
-      "lon": 128.46,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 39.867,
+      "lon": 128.328,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -110986,10 +111105,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Sea of Japan",
       "location_en": "Sea of Japan",
-      "lat": 39.879,
-      "lon": 128.353,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 39.86,
+      "lon": 128.471,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -111005,10 +111124,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Pacific, Zuoying",
       "location_en": "Pacific, Zuoying",
-      "lat": 23.433,
-      "lon": 121.983,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 23.482,
+      "lon": 122.001,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -111024,10 +111143,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Eastern Mediterranean, Alexandria",
       "location_en": "Eastern Mediterranean, Alexandria",
-      "lat": 32.039,
-      "lon": 29.082,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 32.067,
+      "lon": 29.005,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -111043,10 +111162,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Eastern Mediterranean, Alexandria",
       "location_en": "Eastern Mediterranean, Alexandria",
-      "lat": 32.067,
-      "lon": 29.07,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 31.886,
+      "lon": 29.06,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -111062,10 +111181,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Eastern Mediterranean, Alexandria",
       "location_en": "Eastern Mediterranean, Alexandria",
-      "lat": 31.952,
-      "lon": 28.992,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 32.1,
+      "lon": 29.132,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -111081,10 +111200,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Western Mediterranean, Algiers",
       "location_en": "Western Mediterranean, Algiers",
-      "lat": 36.734,
-      "lon": 3.131,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.721,
+      "lon": 3.282,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -111100,10 +111219,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Western Mediterranean, Algiers",
       "location_en": "Western Mediterranean, Algiers",
-      "lat": 36.787,
-      "lon": 3.212,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.637,
+      "lon": 3.185,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -111119,10 +111238,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Western Mediterranean, Algiers",
       "location_en": "Western Mediterranean, Algiers",
-      "lat": 36.636,
-      "lon": 3.208,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 36.634,
+      "lon": 3.178,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     },
     {
@@ -111138,10 +111257,10 @@
       "source_url": "https://www.iiss.org",
       "location": "Baltic Sea, Gdynia",
       "location_en": "Baltic Sea, Gdynia",
-      "lat": 54.595,
-      "lon": 18.52,
-      "published": "2026-12-27T04:44:03.099497+00:00",
-      "scraped_at": "2026-12-27T04:44:03.099497+00:00",
+      "lat": 54.476,
+      "lon": 18.597,
+      "published": "2026-12-27T12:47:26.614097+00:00",
+      "scraped_at": "2026-12-27T12:47:26.614097+00:00",
       "priority": 1
     }
   ]
